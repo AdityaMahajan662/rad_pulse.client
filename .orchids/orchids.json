@@ -1,0 +1,8 @@
+{
+  "startupCommands": [
+    "npm install; npm run dev"
+  ],
+  "projectId": "d72012e2-1717-49da-babe-741e678cbea6",
+  "templateId": "nextjs",
+  "vercelProjectId": "prj_NNUB3rSh6DApU45ybfrS9Wram9gG"
+}
